@@ -1,0 +1,96 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #5fbe06;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+   background-image: url("OIP.jpg");
+  background-size: cover;        
+  background-repeat: no-repeat;  
+  background-position: center;  
+}
+
+
+.container {
+  text-align: center;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 320px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Input */
+input {
+  padding: 10px;
+  width: 80%;
+  font-size: 18px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+/* Win effect */
+input.win {
+  border-color: green;
+  background-color: #e6ffe6;
+}
+
+/* Buttons */
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  background: #3498db;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+/* Play again hidden */
+#playAgain {
+  display: none;
+  background: #2ecc71;
+}
+
+#playAgain:hover {
+  background: #27ae60;
+}
+
+/* Messages */
+#message {
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.high {
+  color: red;
+}
+
+.low {
+  color: orange;
+}
+
+.correct {
+  color: green;
+}
+
+/* History */
+#history {
+  margin-top: 10px;
+  text-align: left;
+  max-height: 100px;
+  overflow-y: auto;
+}
+
+#history li {
+  border-bottom: 1px dashed #ccc;
+  padding: 5px 0;
+}
