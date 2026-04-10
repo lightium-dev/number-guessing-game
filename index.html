@@ -4,8 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<div>
 <h1>Number Guessing Game</h1>
+<h2>concept :</h2>
+<p>The secret number is a whole number between 1 and 100
+The player has unlimited attempts
+After each guess the game gives one of three responses: too high, too low, or correct
+The fewer attempts it takes, the better the player did</p>
+<input type="number" min="1" max="100">  
+<button id="sumbitbtn">submit Guess</button>
+<p>id="messages"></p>
+<p>attempts: <span id="attemts">0</span></p>
+<h3>previous guesses</h3>
+<ul id="history"></ul>
+<button id="play again">play again</button>
+<div>
 </body>
 </html>
